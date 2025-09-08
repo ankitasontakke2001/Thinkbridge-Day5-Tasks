@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Images Demo</title>
+  <link rel="stylesheet" href="components.css">
+</head>
+<body style="font-family: sans-serif; padding: 2rem;">
+
+  <h2>Button with transition + transform</h2>
+  <button class="btn">Hover Me</button>
+
+  <h2>Card with hover effect</h2>
+  <div class="card">
+    <h3>Card Title</h3>
+    <p>This card lifts up slightly on hover using transform + shadow.</p>
+  </div>
+
+  <h2>Responsive Image with srcset</h2>
+  <img
+    class="img-hover"
+    src="https://picsum.photos/800/500"
+    alt="Random scenic view"
+    srcset="
+    https://picsum.photos/400/250 400w,
+    https://picsum.photos/800/500 800w,
+    https://picsum.photos/1200/750 1200w
+    "
+    sizes="(max-width: 600px) 100vw, 600px"
+    loading="lazy"
+  >
+
+</body>
+</html>
